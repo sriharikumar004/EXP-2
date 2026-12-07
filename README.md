@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:**Sriharikumar k | | **Reg. No.:**212225230273 | |
+| **Name:**Sriharikumar k | | **Reg. No.:**| 212225230273 |
 |---|---|---|---|
 | **Date:**03-11-26 | | **Batch / Section:** | 26OD2248(TUESDAY) |
 
@@ -60,7 +60,8 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 <img width="3968" height="2118" alt="image" src="https://github.com/user-attachments/assets/2fd8eaf0-e685-47c7-ad4f-4edf80e7188f" />
 
 ## close circuit diagram
-<img width="3968" height="2118" alt="image" src="https://github.com/user-attachments/assets/85197bc2-bf6b-429c-8dbe-a4f6b993bde1" />
+
+<img width="3968" height="2124" alt="image" src="https://github.com/user-attachments/assets/a79f1fd7-e1ac-4f65-b494-f44b3712e213" />
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -76,7 +77,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### B. Load test – simulation
 
-<img width="3968" height="2124" alt="image" src="https://github.com/user-attachments/assets/a79f1fd7-e1ac-4f65-b494-f44b3712e213" />
+<img width="1390" height="642" alt="image" src="https://github.com/user-attachments/assets/61012d56-e3b2-47e7-b1b0-1017bd47b229" />
 
 **Figure 3:** Virtual Lab simulation – load test
 
